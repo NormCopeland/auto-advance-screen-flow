@@ -1,0 +1,23 @@
+<template>
+    <div>
+      <template if:true={showProgressBar}>
+        <div class="slds-grid slds-grid_align-spread slds-p-bottom_x-small">
+          <span><strong>{progressLabel}</strong></span>
+          <span aria-hidden="true">
+            <strong>{percentage}% Complete</strong>
+          </span>
+        </div>
+        <lightning-progress-bar value={percentage} size="large"></lightning-progress-bar>
+      </template>
+
+      <template if:false={showProgressBar}>
+        <div><strong>{progressLabel}</strong></div>
+      </template>
+
+      <template if:true={showLoadingImage}>
+        <div class={imageWrapperClass}>
+          <img src={imageUrl} alt="Loading" style={imageStyle} />
+        </div>
+      </template>
+    </div>
+  </template>

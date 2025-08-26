@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>55.0</apiVersion>
+    <isExposed>true</isExposed>
+    <masterLabel>Auto Advance Screen Flow</masterLabel>
+    <targets>
+        <target>lightning__FlowScreen</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightning__FlowScreen">
+            <!-- General -->
+            <property name="waitTime" label="General: Wait Time (ms)" type="Integer" required="true" default="1000" description="How long to wait before auto-advancing the screen."/>
+            <property name="progressLabel" label="General: Label" type="String" description="Text label shown above either the progress bar or the image."/>
+
+            <!-- Progress Bar Settings -->
+            <property name="showProgressBar" label="Progress Bar: Show" type="Boolean" default="true" description="Show the Lightning Progress Bar."/>
+            <property name="percentage" label="Progress Bar: Percentage" type="Integer" default="0" description="Completion percent (0–100)."/>
+
+            <!-- Image Settings -->
+            <property name="showLoadingImage" label="Image: Show" type="Boolean" default="false" description="Show a loading image from a Static Resource."/>
+            <property name="imageResourceName" label="Image: Static Resource Name" type="String" default="loadingBar.gif" description="API name of the Static Resource file (e.g., loadingBar or loadingBar.gif)."/>
+            <property name="imageAlignment" label="Image: Alignment" type="String" default="center" description="left | center | right."/>
+            <property name="imageWidth" label="Image: Width (px or %)" type="String" description="Optional width. Enter a number (px) or a value with units (%, px, rem, em, vh, vw)."/>
+            <property name="imageHeight" label="Image: Height (px or %)" type="String" description="Optional height. Enter a number (px) or a value with units (%, px, rem, em, vh, vw)."/>
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>
